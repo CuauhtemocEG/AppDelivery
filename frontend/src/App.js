@@ -337,7 +337,7 @@ const AuthTabs = () => {
               </CardDescription>
             </CardHeader>
             <CardContent>
-              <form onSubmit={(e) => handleSubmit(e, 'customer')} className="space-y-4">
+              <form onSubmit={(e) => handleSubmit(e, 'customer')} className="space-y-4" key={`customer-${isLogin}`}>
                 {!isLogin && (
                   <>
                     <div>
@@ -375,7 +375,7 @@ const AuthTabs = () => {
               </CardDescription>
             </CardHeader>
             <CardContent>
-              <form onSubmit={(e) => handleSubmit(e, 'store_owner')} className="space-y-4">
+              <form onSubmit={(e) => handleSubmit(e, 'store_owner')} className="space-y-4" key={`store-owner-${isLogin}`}>
                 {!isLogin && (
                   <>
                     <div>

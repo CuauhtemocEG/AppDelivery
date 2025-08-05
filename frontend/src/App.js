@@ -275,6 +275,7 @@ const LandingPage = () => {
 const AuthTabs = () => {
   const { login, register } = useAuth();
   const [isLogin, setIsLogin] = useState(true);
+  const [activeTab, setActiveTab] = useState('customer');
 
   const handleSubmit = async (e, userType) => {
     e.preventDefault();

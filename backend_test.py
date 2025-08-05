@@ -396,7 +396,7 @@ def main():
         ("Get Store Menu", tester.test_get_menu),
         ("Create Order", tester.test_create_order),
         ("Get Customer Orders", tester.test_get_customer_orders),
-        ("Get Store Orders", tester.test_store_orders),
+        ("Get Store Orders", tester.test_get_store_orders),
         ("Get Order by ID", tester.test_get_order_by_id),
         ("Update Order Status", tester.test_update_order_status),
     ]
